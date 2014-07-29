@@ -12,7 +12,7 @@ To get set up with the current master version of landmarkerio-server:
 (lmio) dev/path > git clone git@github.com:menpo/landmarkerio-server
 (lmio) dev/path > pip install --no-deps -e ./menpo
 (lmio) dev/path > pip install --no-deps -e ./landmarkerio-server
-(lmio) dev/path > pip install --use-no-wheel cherrypy
+(lmio) dev/path > pip install --no-use-wheel cherrypy
 (lmio) dev/path > pip install enum pathlib
 ```
 Note that CherryPy's wheel installation is broken.
